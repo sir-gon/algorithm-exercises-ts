@@ -84,6 +84,9 @@ lint: test/styling test/static
 
 lint/all: lint/markdown lint/yaml lint/json test/styling test/static
 
+test/security: dependencies
+	${NPM} run security:audit
+
 test/static: dependencies
 	${NPM} run lint
 
