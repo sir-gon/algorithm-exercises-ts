@@ -41,6 +41,7 @@
     "jest:clean": "npx --yes jest --clearCache && npx watchman watch-del-all",
     "jest:bruteforce": "cross-env BRUTEFORCE=true NODE_OPTIONS=--experimental-vm-modules npx jest --no-cache --ci --color --detectOpenHandles --forceExit --runInBand --debug",
     "jest:watch": "cross-env NODE_OPTIONS=--experimental-vm-modules npx jest --no-cache --ci --color --detectOpenHandles --forceExit --runInBand --debug --watchAll",
+    "security:audit": "npm audit --audit-level=high",
     "style:format": "npx prettier --write 'src/**/*.ts'",
     "style:check": "npx prettier --check 'src/**/*.ts'",
     "test": "jest",
