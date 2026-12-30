@@ -31,7 +31,7 @@
   "overrides": {
     "eslint": "$eslint",
     "glob": "15.0.20",
-    "minimatch": "11.0.29"
+    "minimatch": "11.0.31"
   },
   "scripts": {
     "build": "tsc -p tsconfig.prod.json",
