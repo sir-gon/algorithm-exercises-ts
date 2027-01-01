@@ -30,7 +30,7 @@
   },
   "overrides": {
     "eslint": "$eslint",
-    "glob": "15.0.20",
+    "glob": "15.0.21",
     "minimatch": "11.0.31"
   },
   "scripts": {
